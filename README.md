@@ -68,7 +68,7 @@ their local subgraph.
 ## Quickstart
 
 ```bash
-git clone https://github.com/YOUR_USERNAME/multi-robot-comms-fault-allocation
+git clone https://github.com/AD-2208/multi-robot-comms-fault-allocation
 cd multi-robot-comms-fault-allocation
 pip install -r requirements.txt
 
